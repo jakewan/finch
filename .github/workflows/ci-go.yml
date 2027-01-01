@@ -140,17 +140,17 @@ jobs:
           go -C daemon mod tidy -diff
           go -C mcp mod tidy -diff
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v${{ env.GOLANGCI_LINT_VERSION }}
           working-directory: core
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v${{ env.GOLANGCI_LINT_VERSION }}
           working-directory: daemon
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v${{ env.GOLANGCI_LINT_VERSION }}
           working-directory: mcp
